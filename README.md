@@ -1,4 +1,4 @@
-# 🔴 FTIO.IO – Public Warning: Suspected Bitcoin Recovery Scam
+# FTIO.IO – Public Warning: Suspected Bitcoin Recovery Scam 🔴
 
 We want to warn the public about suspected fraudulent cryptocurrency recovery activities associated with F.T.I.O. (ftio.io).
 
